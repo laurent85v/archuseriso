@@ -423,7 +423,7 @@ _partitions() {
 _format_ext4() {
     local _label="${1}" _root_device="${2}" _partnum="${3}"
     _msg_info "partition #${_partnum}: type Ext4, label ${_label}"
-    if ! udevadm lock --device="${_rootdevice}" -- \
+    if ! udevadm lock --device="${_root_device}" -- \
             mkfs.ext4 -L "${_label}" -O encrypt -q -- "${_root_device}" > /dev/null; then
         echo 'Formating partition failed!'
         exit 1
