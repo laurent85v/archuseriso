@@ -174,7 +174,6 @@ jre-openjdk
 #mesa-demos
 mesa-utils
 networkmanager-openconnect
-openpgp-card-tools
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc

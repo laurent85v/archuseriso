@@ -198,7 +198,6 @@ xorg-xsetroot
 baobab
 endeavour
 fprintd
-gedit-plugins
 gnome-calculator
 #gnome-dictionary
 #gnome-logs
@@ -224,7 +223,6 @@ malcontent
 mesa-utils
 nautilus-image-converter
 networkmanager-openconnect
-openpgp-card-tools
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc

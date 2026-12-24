@@ -241,7 +241,7 @@ kdf
 kdialog
 #keditbookmarks
 #kfloppy
-kgamma
+#kgamma
 kget
 #kgpg
 khelpcenter
@@ -271,7 +271,6 @@ markdownpart
 #mesa-demos
 mesa-utils
 networkmanager-openconnect
-openpgp-card-tools
 networkmanager-openvpn
 networkmanager-pptp
 networkmanager-vpnc
@@ -279,7 +278,7 @@ numlockx
 #packagekit-qt5
 plasma-firewall
 plasma-systemmonitor 
-plasma-x11-session
+#plasma-x11-session
 skanlite
 svgpart
 sweeper
